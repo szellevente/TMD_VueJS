@@ -8,7 +8,7 @@ const app = Vue.createApp({
         const logo = {
             src: 'https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg',
             alt: 'PixelBolt logó',
-            width: 121
+            width: 120
         }
 
         const kiemeltek = [
